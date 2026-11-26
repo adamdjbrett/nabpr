@@ -38,25 +38,25 @@ The Annual November Meeting of the National Association of Baptist Professors of
 
 The podcast fills a lacuna that the journal article and the Sunday sermon both leave open: a space where careful scholarship meets a listener on a commute, at the sink, or on a trail. This session convenes scholars, practitioners, and media producers working at the intersection of religion, public life, and digital humanities to explore how we create, translate, and share religious knowledge in contemporary public contexts. We want to talk shop about the craft (and the stakes) of teaching religion on air. Four podcasts constellate the panel:
 
-### 1. "Healing Our Sacred Lake"
+### 1. ["Healing Our Sacred Lake"](https://podcast.lakeback.org/)
 
 <img src="/images/podcast-healing-our-sacred-lake.webp" alt="Healing the Sacred podcast art: fish, an eel, and debris on the floor of Onondaga Lake, with the subtitle Restoring Onondaga Lake through Story, Ceremony, and Public Scholarship" width="220" loading="lazy">
 
 This show follows the Haudenosaunee restoration of Onondaga Lake, NY, the sacred site where the Peacemaker planted the Great Law of Peace and, centuries later, one of the most polluted lakes in "America." **Betty Hill Lyons** (American Indian Law Alliance), **Rebekka King** (St. Francis Xavier University), and **Adam DJ Brett** bring story, ceremony, and public scholarship to bear on what healing a sacred place requires.
 
-### 2. "Bible Divas"
+### 2. ["Bible Divas"](https://podcasts.apple.com/us/podcast/bible-divas/id6784304391)
 
 <img src="/images/podcast-bible-divas.webp" alt="Bible Divas podcast art from Baptist News Global, with a neon logo and photos of the hosts" width="220" loading="lazy">
 
 Biblical scholarship meets honest public conversation, from Baptist News Global. **Angela N. Parker**, **Anna Sieges Beal**, and **Cynthia Shafer-Elliott** make the case that the guild's best work belongs in public (and that it can be fun).
 
-### 3. "Voice of the Turtle"
+### 3. ["Voice of the Turtle"](https://goodfaithmedia.org/voice-of-the-turtle/)
 
 <img src="/images/podcast-voice-of-the-turtle.webp" alt="Voice of the Turtle podcast art: the official AWAB podcast, with a turtle between the words" width="220" loading="lazy">
 
 The official podcast of the Association of Welcoming and Affirming Baptists chronicles the welcoming and affirming movement in Baptist life. **Brian Henderson** and **Mitch Randall** join the panel.
 
-### 4. "Spirit & Power"
+### 4. ["Spirit & Power"](https://podcasts.apple.com/us/podcast/spirit-and-power-charismatics-and-politics-in/id1800245581)
 
 <img src="/images/podcast-spirit-and-power.webp" alt="Spirit and Power podcast art: Charismatics and Politics in American Life with Dr. Leah Payne" width="220" loading="lazy">
 

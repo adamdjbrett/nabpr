@@ -1,7 +1,7 @@
 ---
 layout: base.liquid
 ---
-{% assign featured = collections.posts | first %}
+{% assign featured_posts = collections.posts | where: "data.featured", true | sort: "date" | reverse %}
 {% assign people = collections.posts | people %}
 
 {% comment %}The site's representative h-card: on the home page, with u-url matching it.{% endcomment %}
@@ -14,6 +14,12 @@ layout: base.liquid
   </div>
 </section>
 
+{% if featured_posts.size > 0 %}
+{% assign featured = featured_posts | first %}
+{% assign regular_posts = collections.posts | reject: "data.featured", true %}
+{% assign rail_posts = featured_posts | concat: regular_posts %}
+{% assign column_size = featured_posts.size | minus: 1 | at_least: 6 | divided_by: 2.0 | ceil %}
+{% assign second_column_offset = column_size | plus: 1 %}
 <section class="rail featured shell rise h-feed" aria-labelledby="featured-h">
   <div class="rail__head">
     <h2 class="rail__title p-name" id="featured-h">{{ homepage.featured_heading }}</h2>
@@ -36,7 +42,7 @@ layout: base.liquid
   </article>
   <div class="seconds">
     <div class="seconds__col">
-      {% for post in collections.posts offset: 1 limit: 3 %}
+      {% for post in rail_posts offset: 1 limit: column_size %}
         <article class="second h-entry">
           <span class="kicker">{{ post.data.subheadline | default: "News" | truncate: 46 }}</span>
           <h3 class="second__title"><a class="u-url p-name" href="{{ post.url }}">{{ post.data.title }}</a></h3>
@@ -46,7 +52,7 @@ layout: base.liquid
       {% endfor %}
     </div>
     <div class="seconds__col">
-      {% for post in collections.posts offset: 4 limit: 3 %}
+      {% for post in rail_posts offset: second_column_offset limit: column_size %}
         <article class="second h-entry">
           <span class="kicker">{{ post.data.subheadline | default: "News" | truncate: 46 }}</span>
           <h3 class="second__title"><a class="u-url p-name" href="{{ post.url }}">{{ post.data.title }}</a></h3>
@@ -57,6 +63,7 @@ layout: base.liquid
     </div>
   </div>
 </section>
+{% endif %}
 
 <section class="rail shell rise h-feed" aria-labelledby="latest-h">
   <div class="rail__head">

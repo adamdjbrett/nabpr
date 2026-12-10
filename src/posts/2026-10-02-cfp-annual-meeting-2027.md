@@ -4,6 +4,7 @@ subheadline: "CFP: 2027 Annual Meeting in Raleigh, NC"
 date: 2026-10-02T09:00:00+00:00
 modified: 2026-10-14T11:00:00+00:00
 title: "2027 NABPR Annual Meeting Call for Papers"
+featured: true
 teaser: "The National Association of Baptist Professors of Religion (NABPR) invites paper and panel proposals for the May 17–19, 2027 meeting in Raleigh, North Carolina, on the theme “Faith, Health, and Human Flourishing: Truth, Trust, and the Common Good in a Pluralistic Democracy.” Proposals unrelated to the theme are also welcome. Deadline: January 30, 2027."
 image:
   title: "/images/tj-wallace-raleigh.webp"
